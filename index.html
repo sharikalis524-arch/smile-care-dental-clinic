@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smile Care Dental Clinic & Kids Care Centre | Best Dentist in Ujjain</title>
+<meta name="description" content="Smile Care Dental Clinic - Best dental clinic in Ujjain. Teeth Cleaning, Root Canal, Dental Implants, Braces, Kids Dentistry. Call 9229265003.">
+<meta name="keywords" content="Dental Clinic in Ujjain, Kids Dentist, Best Dentist Near Me, Smile Care Dental Clinic, Dental Implants Ujjain, Root Canal Ujjain">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:#1e293b;background:#fff;line-height:1.6}
+
+/* HEADER */
+.header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);transition:box-shadow .3s}
+.header.scrolled{box-shadow:0 4px 20px rgba(0,0,0,.1)}
+.header-inner{max-width:1200px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-icon{width:44px;height:44px;background:#1E6FD9;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.logo-icon svg{width:26px;height:26px;fill:#fff}
+.logo-text h1{font-size:16px;font-weight:800;color:#0F4C9F;line-height:1.2}
+.logo-text p{font-size:11px;color:#1E6FD9;line-height:1.2}
+.nav{display:flex;gap:4px}
+.nav a{text-decoration:none;padding:8px 14px;font-size:14px;font-weight:500;color:#475569;border-radius:8px;transition:all .2s}
+.nav a:hover{color:#1E6FD9;background:#EFF6FF}
+.header-btns{display:flex;align-items:center;gap:10px}
+.btn-book{background:#1E6FD9;color:#fff;border:none;padding:10px 22px;border-radius:50px;font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;transition:background .2s}
+.btn-book:hover{background:#0F4C9F}
+.phone-badge{display:flex;align-items:center;gap:6px;background:#EFF6FF;color:#1E6FD9;padding:8px 16px;border-radius:50px;font-size:13px;font-weight:600;text-decoration:none;transition:background .2s}
+.phone-badge:hover{background:#DBEAFE}
+.phone-badge svg{width:16px;height:16px}
+.hamburger{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.hamburger svg{width:28px;height:28px;color:#475569}
+
+/* MOBILE MENU */
+.mobile-menu{display:none;position:fixed;top:0;right:-300px;width:280px;height:100vh;background:#fff;z-index:2000;transition:right .3s;box-shadow:-5px 0 20px rgba(0,0,0,.1);padding:20px}
+.mobile-menu.open{right:0}
+.mobile-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:1999}
+.mobile-overlay.open{display:block}
+.mobile-menu .close-btn{background:none;border:none;cursor:pointer;position:absolute;top:16px;right:16px}
+.mobile-menu .close-btn svg{width:24px;height:24px}
+.mobile-menu nav{margin-top:60px;display:flex;flex-direction:column;gap:4px}
+.mobile-menu nav a{text-decoration:none;padding:14px 16px;font-size:15px;font-weight:500;color:#475569;border-radius:10px;transition:all .2s}
+.mobile-menu nav a:hover{color:#1E6FD9;background:#EFF6FF}
+.mobile-menu .mob-btns{position:absolute;bottom:20px;left:20px;right:20px;display:flex;flex-direction:column;gap:10px}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#0F4C9F 0%,#1E6FD9 50%,#38BDF8 100%);padding:120px 20px 80px}
+.hero::before{content:'';position:absolute;top:-100px;right:-100px;width:500px;height:500px;background:rgba(56,189,248,.15);border-radius:50%}
+.hero::after{content:'';position:absolute;bottom:-150px;left:-100px;width:600px;height:600px;background:rgba(6,182,212,.1);border-radius:50%}
+.hero-content{max-width:1200px;margin:auto;position:relative;z-index:1;max-width:650px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 18px;background:rgba(255,255,255,.15);backdrop-filter:blur(8px);border-radius:50px;color:rgba(255,255,255,.9);font-size:14px;font-weight:500;margin-bottom:24px;border:1px solid rgba(255,255,255,.2)}
+.hero-badge .dot{width:8px;height:8px;background:#38BDF8;border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.hero h1{font-size:clamp(36px,7vw,68px);font-weight:800;color:#fff;line-height:1.1;margin-bottom:20px}
+.hero h1 span{color:#38BDF8}
+.hero p{font-size:18px;color:rgba(255,255,255,.85);margin-bottom:32px;max-width:500px;line-height:1.7}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn-hero-primary{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#1E6FD9;padding:16px 32px;border-radius:50px;font-size:16px;font-weight:600;text-decoration:none;transition:all .2s;border:none;cursor:pointer}
+.btn-hero-primary:hover{background:#f0f7ff;transform:translateY(-2px);box-shadow:0 8px 25px rgba(0,0,0,.15)}
+.btn-hero-secondary{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.3);color:#fff;padding:16px 32px;border-radius:50px;font-size:16px;font-weight:600;text-decoration:none;transition:all .2s;backdrop-filter:blur(4px)}
+.btn-hero-secondary:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:40px;margin-top:48px;padding-top:32px;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats .stat-num{font-size:28px;font-weight:800;color:#fff}
+.hero-stats .stat-label{font-size:13px;color:rgba(255,255,255,.65)}
+
+/* SECTIONS */
+.section{padding:80px 20px}
+.section-light{background:#F8FAFC}
+.section-header{text-align:center;margin-bottom:48px}
+.section-badge{display:inline-block;padding:6px 16px;background:#EFF6FF;color:#1E6FD9;border-radius:50px;font-size:13px;font-weight:600;margin-bottom:12px}
+.section-header h2{font-size:clamp(28px,4vw,44px);font-weight:800;color:#0f172a;margin-bottom:8px}
+.section-header h2 span{color:#1E6FD9}
+.section-header p{font-size:17px;color:#64748b;max-width:600px;margin:auto}
+.container{max-width:1200px;margin:auto}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-img{border-radius:20px;overflow:hidden;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.1);height:420px;background:linear-gradient(135deg,#DBEAFE,#EFF6FF);display:flex;align-items:center;justify-content:center}
+.about-img-inner{text-align:center;color:#1E6FD9}
+.about-img-inner svg{width:120px;height:120px;opacity:.6}
+.about-img-inner p{font-size:14px;margin-top:12px;font-weight:600;opacity:.7}
+.about-float{position:absolute;bottom:-20px;right:-10px;background:#fff;border-radius:16px;padding:18px 22px;box-shadow:0 10px 30px rgba(0,0,0,.1);display:flex;align-items:center;gap:12px}
+.about-float-icon{width:48px;height:48px;background:#EFF6FF;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#1E6FD9}
+.about-float .num{font-size:24px;font-weight:800;color:#0f172a}
+.about-float .label{font-size:12px;color:#64748b}
+.about-text h3{font-size:26px;font-weight:700;color:#0f172a;margin-bottom:16px}
+.about-text h3 span{color:#1E6FD9}
+.about-text p{color:#64748b;margin-bottom:12px;line-height:1.8}
+.about-features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.about-feat{display:flex;align-items:start;gap:10px;padding:14px;border-radius:12px;background:#f8fafc;transition:background .2s}
+.about-feat:hover{background:#EFF6FF}
+.about-feat-icon{width:40px;height:40px;background:#EFF6FF;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .2s}
+.about-feat:hover .about-feat-icon{background:#1E6FD9;color:#fff}
+.about-feat-icon svg{width:20px;height:20px;color:#1E6FD9}
+.about-feat:hover .about-feat-icon svg{color:#fff}
+.about-feat h4{font-size:13px;font-weight:600;color:#0f172a}
+.about-feat p{font-size:11px;color:#64748b;margin-top:2px;line-height:1.4}
+
+/* SERVICES */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.service-card{background:#fff;border-radius:16px;padding:24px;border:1px solid #e2e8f0;transition:all .3s;cursor:default}
+.service-card:hover{box-shadow:0 10px 30px rgba(30,111,217,.1);border-color:#1E6FD9;transform:translateY(-4px)}
+.service-icon{width:52px;height:52px;background:#EFF6FF;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;transition:background .3s}
+.service-card:hover .service-icon{background:#1E6FD9}
+.service-icon svg{width:28px;height:28px;color:#1E6FD9;transition:color .3s}
+.service-card:hover .service-icon svg{color:#fff}
+.service-card h3{font-size:15px;font-weight:700;color:#0f172a;margin-bottom:8px;transition:color .3s}
+.service-card:hover h3{color:#1E6FD9}
+.service-card p{font-size:13px;color:#64748b;line-height:1.6}
+
+/* APPOINTMENT */
+.appt-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.appt-info h3{font-size:26px;font-weight:700;color:#0f172a;margin-bottom:16px}
+.appt-info h3 span{color:#1E6FD9}
+.appt-info p{color:#64748b;font-size:16px;line-height:1.7;margin-bottom:28px}
+.appt-feature{display:flex;gap:14px;margin-bottom:20px}
+.appt-feat-icon{width:48px;height:48px;background:#EFF6FF;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.appt-feat-icon svg{width:24px;height:24px;color:#1E6FD9}
+.appt-feat h4{font-size:15px;font-weight:600;color:#0f172a}
+.appt-feat p{font-size:13px;color:#64748b;margin-top:2px}
+.appt-timing{background:#EFF6FF;border-radius:14px;padding:20px;margin-top:24px}
+.appt-timing h4{font-size:14px;font-weight:700;color:#0F4C9F;margin-bottom:6px}
+.appt-timing p{font-size:13px;color:#64748b}
+.appt-form{background:#fff;border-radius:20px;padding:32px;box-shadow:0 15px 40px rgba(0,0,0,.06);border:1px solid #e2e8f0}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;font-size:14px;font-weight:500;color:#374151;margin-bottom:6px}
+.form-group label .req{color:#ef4444}
+.form-group input,.form-group textarea{width:100%;padding:12px 16px;border:1px solid #e2e8f0;border-radius:10px;font-size:14px;font-family:'Inter',sans-serif;transition:border-color .2s;outline:none}
+.form-group input:focus,.form-group textarea:focus{border-color:#1E6FD9;box-shadow:0 0 0 3px rgba(30,111,217,.1)}
+.form-group textarea{min-height:90px;resize:none}
+.form-btns{display:flex;gap:12px;margin-top:20px}
+.btn-submit{flex:1;padding:14px;background:#1E6FD9;color:#fff;border:none;border-radius:10px;font-size:15px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:background .2s;font-family:'Inter',sans-serif}
+.btn-submit:hover{background:#0F4C9F}
+.btn-whatsapp{flex:1;padding:14px;background:#25D366;color:#fff;border:none;border-radius:10px;font-size:15px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:background .2s;text-decoration:none;font-family:'Inter',sans-serif}
+.btn-whatsapp:hover{background:#1da851}
+
+/* GALLERY */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gallery-item{border-radius:16px;overflow:hidden;position:relative;cursor:pointer;aspect-ratio:16/10;background:linear-gradient(135deg,var(--c1),var(--c2));display:flex;align-items:center;justify-content:center;transition:transform .3s}
+.gallery-item:hover{transform:scale(1.02)}
+.gallery-item svg{width:48px;height:48px;color:rgba(255,255,255,.5)}
+.gallery-caption{position:absolute;bottom:0;left:0;right:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,.6));color:#fff;font-size:13px;font-weight:600;opacity:0;transform:translateY(8px);transition:all .3s}
+.gallery-item:hover .gallery-caption{opacity:1;transform:translateY(0)}
+
+/* TESTIMONIALS */
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.test-card{background:#fff;border-radius:16px;padding:24px;border:1px solid #e2e8f0;transition:box-shadow .3s;position:relative}
+.test-card:hover{box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.test-stars{display:flex;gap:3px;margin-bottom:12px}
+.test-stars svg{width:16px;height:16px;fill:#f59e0b;color:#f59e0b}
+.test-stars svg.empty{fill:#e2e8f0;color:#e2e8f0}
+.test-card .quote-icon{position:absolute;top:20px;right:20px;color:#1E6FD9;opacity:.08}
+.test-card .quote-icon svg{width:32px;height:32px}
+.test-card p{font-size:13px;color:#64748b;line-height:1.7;margin-bottom:16px}
+.test-author{display:flex;align-items:center;gap:10px;padding-top:14px;border-top:1px solid #f1f5f9}
+.test-avatar{width:40px;height:40px;background:#1E6FD9;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:700}
+.test-author h4{font-size:14px;font-weight:600;color:#0f172a}
+.test-author span{font-size:12px;color:#94a3b8}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.contact-cards{display:flex;flex-direction:column;gap:16px}
+.contact-card{display:flex;align-items:start;gap:14px;padding:20px;background:#F8FAFC;border-radius:14px;transition:background .2s}
+.contact-card:hover{background:#EFF6FF}
+.contact-card-icon{width:48px;height:48px;background:#EFF6FF;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .2s}
+.contact-card:hover .contact-card-icon{background:#1E6FD9}
+.contact-card-icon svg{width:20px;height:20px;color:#1E6FD9;transition:color .2s}
+.contact-card:hover .contact-card-icon svg{color:#fff}
+.contact-card h4{font-size:15px;font-weight:600;color:#0f172a}
+.contact-card a,.contact-card p{font-size:13px;color:#64748b;margin-top:2px;word-break:break-word}
+.contact-card a{color:#1E6FD9;text-decoration:none}
+.contact-card a:hover{text-decoration:underline}
+.contact-call{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;background:#1E6FD9;color:#fff;border-radius:50px;font-size:16px;font-weight:600;text-decoration:none;margin-top:20px;transition:background .2s}
+.contact-call:hover{background:#0F4C9F}
+.contact-call svg{width:20px;height:20px}
+.contact-map{border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08);border:1px solid #e2e8f0;min-height:400px}
+.contact-map iframe{width:100%;height:100%;min-height:400px;border:0}
+
+/* FOOTER */
+.footer-cta{background:#1E6FD9;padding:32px 20px}
+.footer-cta-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
+.footer-cta h3{font-size:22px;font-weight:700;color:#fff}
+.footer-cta p{font-size:14px;color:rgba(255,255,255,.75)}
+.footer-cta-btns{display:flex;gap:12px}
+.btn-cta-primary{display:inline-flex;align-items:center;gap:6px;padding:12px 24px;background:#fff;color:#1E6FD9;border-radius:50px;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s}
+.btn-cta-primary:hover{background:#f0f7ff}
+.btn-cta-secondary{display:inline-flex;align-items:center;gap:6px;padding:12px 24px;border:2px solid #fff;color:#fff;border-radius:50px;font-size:14px;font-weight:600;text-decoration:none;transition:all .2s}
+.btn-cta-secondary:hover{background:rgba(255,255,255,.1)}
+.footer{background:#0F4C9F;color:#fff;padding:48px 20px 0}
+.footer-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:32px}
+.footer h4{font-size:15px;font-weight:600;margin-bottom:16px}
+.footer-about p{font-size:13px;color:rgba(255,255,255,.6);line-height:1.7}
+.footer-links a{display:block;color:rgba(255,255,255,.6);text-decoration:none;font-size:13px;padding:4px 0;transition:color .2s}
+.footer-links a:hover{color:#fff}
+.footer-contact-info li{display:flex;align-items:start;gap:8px;margin-bottom:10px;list-style:none}
+.footer-contact-info svg{width:16px;height:16px;flex-shrink:0;margin-top:2px;color:rgba(255,255,255,.5)}
+.footer-contact-info span{font-size:13px;color:rgba(255,255,255,.6)}
+.footer-contact-info a{color:rgba(255,255,255,.6);text-decoration:none}
+.footer-contact-info a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding:18px 20px;text-align:center}
+.footer-bottom p{font-size:13px;color:rgba(255,255,255,.5)}
+
+/* WHATSAPP FLOAT */
+.wa-float{position:fixed;bottom:24px;right:24px;z-index:999;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.wa-tooltip{background:#fff;border-radius:12px;padding:12px 16px;box-shadow:0 6px 20px rgba(0,0,0,.12);max-width:200px;font-size:12px;animation:fadeInUp .3s}
+.wa-tooltip h4{font-size:13px;font-weight:600;color:#0f172a}
+.wa-tooltip p{color:#64748b;margin-top:2px}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.wa-btn{width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(37,211,102,.35);transition:transform .2s,box-shadow .2s;text-decoration:none}
+.wa-btn:hover{transform:scale(1.1);box-shadow:0 8px 25px rgba(37,211,102,.4)}
+.wa-btn svg{width:28px;height:28px;fill:#fff}
+
+/* SCROLL TO TOP */
+.scroll-top{position:fixed;bottom:90px;right:28px;z-index:998;width:40px;height:40px;background:rgba(255,255,255,.9);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.1);cursor:pointer;border:none;opacity:0;transition:opacity .3s}
+.scroll-top.show{opacity:1}
+.scroll-top svg{width:20px;height:20px;color:#1E6FD9}
+
+/* ANIMATIONS */
+.fade-in{opacity:0;transform:translateY(30px);transition:opacity .6s,transform .6s}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+.nav{display:none}
+.hamburger{display:block}
+.about-grid,.appt-grid,.contact-grid{grid-template-columns:1fr}
+.about-img{height:300px}
+.test-grid{grid-template-columns:1fr 1fr}
+.gallery-grid{grid-template-columns:1fr 1fr}
+.footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+.hero h1{font-size:32px}
+.hero-btns{flex-direction:column}
+.btn-hero-primary,.btn-hero-secondary{width:100%;justify-content:center;text-align:center}
+.hero-stats{flex-direction:column;gap:16px}
+.section{padding:56px 16px}
+.services-grid{grid-template-columns:1fr}
+.test-grid{grid-template-columns:1fr}
+.gallery-grid{grid-template-columns:1fr}
+.appt-form{padding:20px}
+.form-btns{flex-direction:column}
+.footer-grid{grid-template-columns:1fr}
+.footer-cta-inner{flex-direction:column;text-align:center}
+.footer-cta-btns{flex-direction:column;width:100%}
+.btn-cta-primary,.btn-cta-secondary{width:100%;justify-content:center;text-align:center}
+.about-features{grid-template-columns:1fr}
+.about-float{right:10px;bottom:-10px}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+<div class="header-inner">
+<a href="#home" class="logo">
+<div class="logo-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2C8 2 6 5 6 8c0 3-1 5-2 7 0 3 2 5 4 5 1 0 2-1 3-1s2 1 3 1c2 0 4-2 4-5-1-2-2-4-2-7 0-3-2-6-4-6z"/><path d="M12 2v16"/></svg>
+</div>
+<div class="logo-text">
+<h1>Smile Care</h1>
+<p>Dental Clinic & Kids Care</p>
+</div>
+</a>
+<nav class="nav">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#appointment">Appointment</a>
+<a href="#gallery">Gallery</a>
+<a href="#testimonials">Testimonials</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="header-btns">
+<a href="#appointment" class="btn-book">Book Appointment</a>
+<a href="tel:9229265003" class="phone-badge">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+9229265003
+</a>
+</div>
+<button class="hamburger" onclick="toggleMobile()">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+</button>
+</div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-overlay" id="mobileOverlay" onclick="toggleMobile()"></div>
+<div class="mobile-menu" id="mobileMenu">
+<button class="close-btn" onclick="toggleMobile()">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+</button>
+<nav>
+<a href="#home" onclick="toggleMobile()">Home</a>
+<a href="#about" onclick="toggleMobile()">About</a>
+<a href="#services" onclick="toggleMobile()">Services</a>
+<a href="#appointment" onclick="toggleMobile()">Appointment</a>
+<a href="#gallery" onclick="toggleMobile()">Gallery</a>
+<a href="#testimonials" onclick="toggleMobile()">Testimonials</a>
+<a href="#contact" onclick="toggleMobile()">Contact</a>
+</nav>
+<div class="mob-btns">
+<a href="#appointment" class="btn-book" onclick="toggleMobile()" style="text-align:center;display:block">Book Appointment</a>
+<a href="tel:9229265003" class="phone-badge" style="justify-content:center">9229265003</a>
+</div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="hero-badge"><span class="dot"></span>Trusted Dental Care in Ujjain</div>
+<h1>Your Smile,<br><span>Our Priority</span></h1>
+<p>Comprehensive dental care for the whole family. From routine check-ups to advanced treatments, we ensure your smile stays healthy and beautiful.</p>
+<div class="hero-btns">
+<a href="#appointment" class="btn-hero-primary">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+Book Appointment
+</a>
+<a href="tel:9229265003" class="btn-hero-secondary">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+Call Now
+</a>
+</div>
+<div class="hero-stats">
+<div><div class="stat-num">10+</div><div class="stat-label">Years Experience</div></div>
+<div><div class="stat-num">5000+</div><div class="stat-label">Happy Patients</div></div>
+<div><div class="stat-num">10+</div><div class="stat-label">Dental Services</div></div>
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+<div class="container">
+<div class="section-header fade-in">
+<span class="section-badge">About Us</span>
+<h2>Welcome to <span>Smile Care</span></h2>
+<p>Your trusted partner for complete dental and pediatric care in Ujjain</p>
+</div>
+<div class="about-grid">
+<div class="about-img fade-in">
+<div class="about-img-inner">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 2C8 2 6 5 6 8c0 3-1 5-2 7 0 3 2 5 4 5 1 0 2-1 3-1s2 1 3 1c2 0 4-2 4-5-1-2-2-4-2-7 0-3-2-6-4-6z"/></svg>
+<p>Smile Care Dental Clinic</p>
+</div>
+<div class="about-float">
+<div class="about-feat-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+</div>
+<div><div class="num">10+</div><div class="label">Years of Excellence</div></div>
+</div>
+</div>
+<div class="about-text fade-in">
+<h3>Providing Quality Dental Care with a <span>Personal Touch</span></h3>
+<p>At <strong>Smile Care Dental Clinic & Kids Care Centre</strong>, located in Freeganj, Ujjain, we believe everyone deserves a healthy, confident smile. Our clinic combines modern dental technology with a warm, caring environment.</p>
+<p>From routine dental check-ups to advanced cosmetic procedures, our experienced team is dedicated to delivering gentle, effective treatments for patients of all ages.</p>
+<div class="about-features">
+<div class="about-feat">
+<div class="about-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+<div><h4>Experienced Doctors</h4><p>Skilled dentists with years of expertise</p></div>
+</div>
+<div class="about-feat">
+<div class="about-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+<div><h4>Complete Hygiene</h4><p>Highest standards of sterilization</p></div>
+</div>
+<div class="about-feat">
+<div class="about-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
+<div><h4>Kids Friendly</h4><p>Fun, friendly environment for children</p></div>
+</div>
+<div class="about-feat">
+<div class="about-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg></div>
+<div><h4>Modern Technology</h4><p>State-of-the-art equipment</p></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section class="section section-light" id="services">
+<div class="container">
+<div class="section-header fade-in">
+<span class="section-badge">Our Services</span>
+<h2>Comprehensive <span>Dental Services</span></h2>
+<p>From routine check-ups to advanced cosmetic procedures, we offer a complete range of dental treatments under one roof.</p>
+</div>
+<div class="services-grid">
+<div class="service-card fade-in">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.5 3 6 5.5 6 8c0 2-.5 3-1.5 4.5C3.5 14 3 15 3 16c0 2.5 1.5 4 4 4 1 0 2-.5 3-.5s2 .5 3 .5c2.5 0 4-1.5 4-4 0-1-.5-2-1.5-3.5C14.5 11 14 10 14 8c0-2.5-1-5-2-6z"/></svg></div>
+<h3>Teeth Cleaning & Polishing</h3>
+<p>Professional deep cleaning to remove plaque and tartar, leaving your teeth sparkling clean and healthy.</p>
+</div>
+<div class="service-card fade-in">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg></div>
+<h3>Tooth Extraction</h3>
+<p>Gentle and pain-free tooth removal with advanced techniques and proper post-care guidance.</p>
+</div>
+<div class="service-card fade-in">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+<h3>Root Canal Treatment</h3>
+<p>Advanced RCT to save infected teeth with minimal discomfort and long-lasting results.</p>
+</div>
+<div class="service-card fade-in">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0020 0h-3"/></svg></div>
+<h3>Dental Implants</h3>
+<p>Permanent tooth replacement solutions that look, feel, and function like natural teeth.</p>
+</div>
+<div class="service-card fade-in">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></div>
+<h3>Teeth Whitening</h3>
+<p>Professional whitening treatments to brighten your smile by several shades in just one visit.</p>
+</div>
+<div class="service-card fade-in">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12c0-4 3.5-8 8-8s8 4 8 8"/><path d="M4 12c0 4 3.5 8 8 8s8-4 8-8"/><circle cx="8" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="16" cy="12" r="1.5"/></svg></div>
+<h3>Braces & Aligners</h3>
+<p>Orthodontic treatments including traditional braces and clear aligners for a perfectly aligned smile.</p>
+</div>
+<div class="service-card fade-in">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+<h3>Pediatric Dental Care</h3>
+<p>Specialized kids dentistry in a fun, child-friendly environment with gentle and caring approach.</p>
+</div>
+<div class="service-card fade-in">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+<h3>Gum Treatment</h3>
+<p>Comprehensive gum care to treat gingivitis, periodontal disease, and maintain healthy gums.</p>
+</div>
+<div class="service-card fade-in">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg></div>
+<h3>Dental Fillings</h3>
+<p>Tooth-colored fillings to restore cavities and damaged teeth with a natural-looking finish.</p>
+</div>
+<div class="service-card fade-in">
+<div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10"/><path d="M22 2L13 11"/></svg></div>
+<h3>Smile Designing</h3>
+<p>Cosmetic dental procedures including veneers and smile makeovers for your dream smile.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- APPOINTMENT -->
+<section class="section" id="appointment">
+<div class="container">
+<div class="appt-grid">
+<div class="appt-info fade-in">
+<span class="section-badge">Book Appointment</span>
+<h3>Schedule Your <span>Visit Today</span></h3>
+<p>Book your appointment online or reach out via WhatsApp. Our team will get back to you promptly to confirm your visit.</p>
+<div class="appt-feature">
+<div class="appt-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+<div><h4>Easy Scheduling</h4><p>Choose your preferred date and time. We'll confirm within hours.</p></div>
+</div>
+<div class="appt-feature">
+<div class="appt-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+<div><h4>WhatsApp Booking</h4><p>Prefer messaging? Book via WhatsApp for quick scheduling.</p></div>
+</div>
+<div class="appt-timing">
+<h4>Clinic Timings</h4>
+<p>Monday - Saturday: 10:00 AM - 8:00 PM</p>
+<p>Sunday: 10:00 AM - 2:00 PM</p>
+</div>
+</div>
+<div class="appt-form fade-in" id="apptForm">
+<div class="form-group">
+<label>Full Name <span class="req">*</span></label>
+<input type="text" id="apptName" placeholder="Enter your name">
+</div>
+<div class="form-group">
+<label>Phone Number <span class="req">*</span></label>
+<input type="tel" id="apptPhone" placeholder="Enter your phone number">
+</div>
+<div class="form-group">
+<label>Preferred Date <span class="req">*</span></label>
+<input type="date" id="apptDate">
+</div>
+<div class="form-group">
+<label>Message (Optional)</label>
+<textarea id="apptMsg" placeholder="Tell us about your dental concern..."></textarea>
+</div>
+<div class="form-btns">
+<button class="btn-submit" onclick="submitForm()">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+Book Appointment
+</button>
+<a href="https://wa.me/919229265003?text=Hello%20Smile%20Care%20Dental%20Clinic!%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="btn-whatsapp">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+WhatsApp
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="section section-light" id="gallery">
+<div class="container">
+<div class="section-header fade-in">
+<span class="section-badge">Gallery</span>
+<h2>Our <span>Clinic Gallery</span></h2>
+<p>Take a look at our modern facilities and the quality of care we provide.</p>
+</div>
+<div class="gallery-grid">
+<div class="gallery-item fade-in" style="--c1:#1E6FD9;--c2:#38BDF8">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+<div class="gallery-caption">Modern Clinic Interior</div>
+</div>
+<div class="gallery-item fade-in" style="--c1:#0F4C9F;--c2:#1E6FD9">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+<div class="gallery-caption">Kids Dental Care</div>
+</div>
+<div class="gallery-item fade-in" style="--c1:#06B6D4;--c2:#38BDF8">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10"/></svg>
+<div class="gallery-caption">Dental Treatment Room</div>
+</div>
+<div class="gallery-item fade-in" style="--c1:#1E6FD9;--c2:#06B6D4">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+<div class="gallery-caption">Advanced Equipment</div>
+</div>
+<div class="gallery-item fade-in" style="--c1:#0F4C9F;--c2:#06B6D4">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/></svg>
+<div class="gallery-caption">Smile Designing Results</div>
+</div>
+<div class="gallery-item fade-in" style="--c1:#38BDF8;--c2:#06B6D4">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+<div class="gallery-caption">Our Expert Team</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials">
+<div class="container">
+<div class="section-header fade-in">
+<span class="section-badge">Testimonials</span>
+<h2>What Our <span>Patients Say</span></h2>
+<p>Hear from our happy patients about their experience at Smile Care Dental Clinic.</p>
+</div>
+<div class="test-grid">
+<div class="test-card fade-in">
+<div class="quote-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg></div>
+<div class="test-stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+<p>"Excellent dental care! The root canal treatment was completely pain-free. Highly recommended for anyone looking for the best dentist in Ujjain."</p>
+<div class="test-author"><div class="test-avatar">RS</div><div><h4>Rajesh Sharma</h4><span>Patient</span></div></div>
+</div>
+<div class="test-card fade-in">
+<div class="quote-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg></div>
+<div class="test-stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+<p>"My kids love coming to Smile Care! The pediatric dental care is amazing. The staff makes children feel comfortable and the environment is friendly."</p>
+<div class="test-author"><div class="test-avatar">PP</div><div><h4>Priya Patel</h4><span>Patient</span></div></div>
+</div>
+<div class="test-card fade-in">
+<div class="quote-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg></div>
+<div class="test-stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+<p>"Got my dental implants done here. The results are fantastic - they look and feel natural. The doctors are experienced and the clinic is very clean."</p>
+<div class="test-author"><div class="test-avatar">AJ</div><div><h4>Amit Joshi</h4><span>Patient</span></div></div>
+</div>
+<div class="test-card fade-in">
+<div class="quote-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg></div>
+<div class="test-stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+<p>"Teeth whitening results exceeded my expectations! My smile is now so much brighter. The staff is polite and the treatment was comfortable."</p>
+<div class="test-author"><div class="test-avatar">SG</div><div><h4>Sneha Gupta</h4><span>Patient</span></div></div>
+</div>
+<div class="test-card fade-in">
+<div class="quote-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg></div>
+<div class="test-stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" class="empty"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+<p>"Very good dental clinic with modern equipment. The braces treatment for my daughter was handled very well with great care throughout."</p>
+<div class="test-author"><div class="test-avatar">VS</div><div><h4>Vikram Singh</h4><span>Patient</span></div></div>
+</div>
+<div class="test-card fade-in">
+<div class="quote-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg></div>
+<div class="test-stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+<p>"Best dental clinic in Ujjain! I come here for regular check-ups and teeth cleaning. The hygiene standards are top-notch and doctors are very knowledgeable."</p>
+<div class="test-author"><div class="test-avatar">MA</div><div><h4>Meera Agarwal</h4><span>Patient</span></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section-light" id="contact">
+<div class="container">
+<div class="section-header fade-in">
+<span class="section-badge">Contact Us</span>
+<h2>Get In <span>Touch</span></h2>
+<p>Visit us at our clinic or reach out through any channel below.</p>
+</div>
+<div class="contact-grid">
+<div class="contact-cards fade-in">
+<div class="contact-card">
+<div class="contact-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+<div><h4>Phone</h4><a href="tel:9229265003">9229265003</a></div>
+</div>
+<div class="contact-card">
+<div class="contact-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+<div><h4>Address</h4><p>1st Floor, Police Station, 32, Varruchi Marg, Near Gurudwara, Above Shri M Mobile, Freeganj, Madhav Nagar, Ujjain, MP 456006</p></div>
+</div>
+<div class="contact-card">
+<div class="contact-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+<div><h4>Working Hours</h4><p>Mon-Sat: 10:00 AM - 8:00 PM<br>Sunday: 10:00 AM - 2:00 PM</p></div>
+</div>
+<div class="contact-card">
+<div class="contact-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+<div><h4>WhatsApp</h4><a href="https://wa.me/919229265003" target="_blank">Chat with us on WhatsApp</a></div>
+</div>
+<a href="tel:9229265003" class="contact-call">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+Call Now: 9229265003
+</a>
+</div>
+<div class="contact-map fade-in">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.0!2d75.7873!3d23.1795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDEwJzQ2LjIiTiA3NcKwNDcnMTQuMyJF!5e0!3m2!1sen!2sin!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Smile Care Dental Clinic Location"></iframe>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER CTA -->
+<div class="footer-cta">
+<div class="footer-cta-inner">
+<div>
+<h3>Ready for a Healthy Smile?</h3>
+<p>Book your appointment today and experience the best dental care in Ujjain.</p>
+</div>
+<div class="footer-cta-btns">
+<a href="tel:9229265003" class="btn-cta-primary">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+Call Now
+</a>
+<a href="#appointment" class="btn-cta-secondary">Book Appointment</a>
+</div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+<div class="footer-grid">
+<div class="footer-about">
+<div style="display:flex;align-items:center;gap:10px;margin-bottom:14px">
+<div style="width:40px;height:40px;background:rgba(255,255,255,.15);border-radius:50%;display:flex;align-items:center;justify-content:center">
+<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="width:22px;height:22px"><path d="M12 2C8 2 6 5 6 8c0 3-1 5-2 7 0 3 2 5 4 5 1 0 2-1 3-1s2 1 3 1c2 0 4-2 4-5-1-2-2-4-2-7 0-3-2-6-4-6z"/><path d="M12 2v16"/></svg>
+</div>
+<div>
+<div style="font-weight:700;font-size:16px">Smile Care</div>
+<div style="font-size:11px;opacity:.7">Dental Clinic & Kids Care Centre</div>
+</div>
+</div>
+<p>Your trusted dental clinic in Ujjain providing comprehensive dental care and pediatric dentistry services for the entire family.</p>
+</div>
+<div class="footer-links">
+<h4>Quick Links</h4>
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#testimonials">Testimonials</a>
+<a href="#appointment">Book Appointment</a>
+</div>
+<div class="footer-links">
+<h4>Our Services</h4>
+<a href="#services">Teeth Cleaning</a>
+<a href="#services">Root Canal (RCT)</a>
+<a href="#services">Dental Implants</a>
+<a href="#services">Teeth Whitening</a>
+<a href="#services">Braces & Aligners</a>
+<a href="#services">Kids Dentistry</a>
+</div>
+<div>
+<h4>Contact Info</h4>
+<ul class="footer-contact-info">
+<li>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+<span>1st Floor, Police Station, 32, Varruchi Marg, Near Gurudwara, Freeganj, Ujjain, MP 456006</span>
+</li>
+<li>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+<a href="tel:9229265003">9229265003</a>
+</li>
+<li>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+<a href="https://wa.me/919229265003" target="_blank">WhatsApp Chat</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p>&copy; 2025 Smile Care Dental Clinic & Kids Care Centre. All rights reserved.</p>
+</div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<div class="wa-float" id="waFloat">
+<div class="wa-tooltip">
+<h4>Need Help?</h4>
+<p>Chat with us on WhatsApp for quick assistance!</p>
+</div>
+<a href="https://wa.me/919229265003?text=Hello%20Smile%20Care%20Dental%20Clinic!%20I%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank" class="wa-btn">
+<svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+</div>
+
+<!-- SCROLL TOP -->
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<!-- JAVASCRIPT -->
+<script>
+// Sticky header
+window.addEventListener('scroll',function(){
+  document.getElementById('header').classList.toggle('scrolled',window.scrollY>20);
+  document.getElementById('scrollTop').classList.toggle('show',window.scrollY>400);
+});
+
+// Mobile menu
+function toggleMobile(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+  document.getElementById('mobileOverlay').classList.toggle('open');
+}
+
+// Fade in on scroll
+const obs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}
+  });
+},{threshold:0.1});
+document.querySelectorAll('.fade-in').forEach(function(el){obs.observe(el)});
+
+// Form submit
+function submitForm(){
+  var name=document.getElementById('apptName').value.trim();
+  var phone=document.getElementById('apptPhone').value.trim();
+  var date=document.getElementById('apptDate').value;
+  if(!name||!phone||!date){
+    alert('Please fill Name, Phone, and Date!');
+    return;
+  }
+  var msg='Hello Smile Care Dental Clinic!\n\nI would like to book an appointment.\n\nName: '+name+'\nPhone: '+phone+'\nDate: '+date+'\nMessage: '+(document.getElementById('apptMsg').value||'N/A');
+  window.open('https://wa.me/919229265003?text='+encodeURIComponent(msg),'_blank');
+  alert('Thank you '+name+'! Redirecting to WhatsApp to confirm your appointment.');
+}
+
+// WhatsApp tooltip hide on scroll
+var waTimeout;
+document.getElementById('waFloat').addEventListener('mouseenter',function(){clearTimeout(waTimeout)});
+document.getElementById('waFloat').addEventListener('mouseleave',function(){waTimeout=setTimeout(function(){document.querySelector('.wa-tooltip').style.display='none'},4000)});
+setTimeout(function(){document.querySelector('.wa-tooltip').style.display='none'},6000);
+</script>
+</body>
+</html>
